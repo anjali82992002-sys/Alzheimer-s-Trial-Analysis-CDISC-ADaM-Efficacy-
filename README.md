@@ -71,8 +71,7 @@ visibly larger in magnitude with a deceptively narrow CI -- the classic LOCF
 failure mode of treating an imputed value as if it were observed. None of the
 three reaches conventional significance in this ~250-subject teaching dataset
 (all p > 0.05), which is an expected, honest result for a small trial, not
-evidence the drug does nothing. Full efficacy table and forest plot in
-`project4_adascog_efficacy_report.docx`.
+evidence the drug does nothing.
 
 ## Key limitations
 
